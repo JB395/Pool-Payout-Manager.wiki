@@ -14,7 +14,7 @@ Testnet Faucet
 
 Get free Testnet QTUM, once every 24 hours http://testnet-faucet.qtum.info
 
- 
+![Testnet Faucet](https://github.com/JB395/Various-Documentation/blob/master/12.%20Addnode.jpg) 
 Qtum Testnet Faucet
 
 Testnet on the Qtum Web Wallet
